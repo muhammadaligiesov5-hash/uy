@@ -1,0 +1,37 @@
+body {
+    background-color: brown;
+}
+
+.a {
+    background-color: aqua;
+    color: aliceblue;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.b {
+    background-color: bisque;
+}
+
+.d {
+    background-color: white;
+    width: 25%;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.d img {
+    width: 150px;
+}
+.e{
+    background-color: white;
+    width: 25%;
+    text-align: center;
+    border-radius: 20px;
+}
+.s img{
+    background-color: white;
+    width: 25%;
+    text-align: center;
+    border-radius: 20px;
+}
